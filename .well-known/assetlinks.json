@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.solanki444333_tech.twa",
-        "sha256_cert_fingerprints": ["00:BD:76:82:DF:63:39:F1:F4:49:0F:AC:AA:E7:91:5F:F0:E1:7B:51:B2:7C:E8:84:10:8F:4E:77:80:83:4F:33"]
-      }
-    }]
